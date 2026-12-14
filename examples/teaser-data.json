@@ -1,0 +1,20 @@
+{
+  "company": "Northwind Modular Homes",
+  "tagline": "Factory-built homes delivered in 90 days, not 9 months",
+  "overview": "Northwind designs and builds modular single-family homes in a climate-controlled factory, then sets them on site in under a week. Builders get predictable schedules and fewer weather delays; buyers get a finished home months sooner.",
+  "founded": 2019,
+  "location": "Richmond, VA",
+  "industry": "Residential construction",
+  "employees": 84,
+  "stage": "Series A",
+  "revenue": "$6.2M",
+  "ebitda": "$0.9M",
+  "growth": "+64%",
+  "raise": "$8.0M",
+  "valuation": "$32M",
+  "highlights": "• Backlog of 210 homes across four regional builders, equal to roughly 14 months of factory capacity.\n• Gross margin of 31%, up from 22% two years ago, driven by standardized floor plans and bulk purchasing.\n• Average build time of 88 days from contract to keys, against an industry norm of seven to nine months.\n• Repeat business: three of the four builder partners have signed second-phase agreements.\n• Experienced team with former leaders from national homebuilders and precision manufacturing.",
+  "useOfFunds": "Second production line to double annual capacity to 400 homes (60%), expansion into the Carolinas (25%), and working capital (15%).",
+  "contactName": "Jordan Ellis, CFO",
+  "contactEmail": "jordan@northwind.example",
+  "contactPhone": "(555) 010-2048"
+}
