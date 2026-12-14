@@ -1,0 +1,20 @@
+{
+  "company": {"x":40,"y":34,"width":380,"height":34,"fontSize":26,"minFontSize":14,"font":"Helvetica-Bold","color":[1,1,1],"multiline":false},
+  "tagline": {"x":40,"y":74,"width":380,"fontSize":12,"minFontSize":8,"color":[0.82,0.86,1]},
+  "overview": {"x":40,"y":160,"width":532,"height":62,"fontSize":11,"minFontSize":7},
+  "founded": {"x":140,"y":268,"width":140,"fontSize":10},
+  "location": {"x":140,"y":290,"width":140,"fontSize":10},
+  "industry": {"x":140,"y":312,"width":140,"fontSize":10},
+  "employees": {"x":140,"y":334,"width":140,"fontSize":10},
+  "stage": {"x":140,"y":356,"width":140,"fontSize":10},
+  "revenue": {"x":432,"y":268,"width":140,"fontSize":10,"align":"right"},
+  "ebitda": {"x":432,"y":290,"width":140,"fontSize":10,"align":"right"},
+  "growth": {"x":432,"y":312,"width":140,"fontSize":10,"align":"right"},
+  "raise": {"x":432,"y":334,"width":140,"fontSize":10,"align":"right","font":"Helvetica-Bold"},
+  "valuation": {"x":432,"y":356,"width":140,"fontSize":10,"align":"right"},
+  "highlights": {"x":40,"y":422,"width":532,"height":150,"fontSize":11,"minFontSize":7},
+  "useOfFunds": {"x":40,"y":616,"width":532,"height":56,"fontSize":11,"minFontSize":7},
+  "contactName": {"x":40,"y":728,"width":180,"fontSize":10,"font":"Helvetica-Bold"},
+  "contactEmail": {"x":230,"y":728,"width":200,"fontSize":10},
+  "contactPhone": {"x":440,"y":728,"width":132,"fontSize":10,"align":"right"}
+}
