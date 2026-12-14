@@ -1,0 +1,56 @@
+{
+  "name": "pdf-template-fill",
+  "version": "0.1.0",
+  "description": "Fill PDF templates with data: fillable form fields or text boxes on a flat design, auto-shrunk and wrapped to fit.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test test/*.test.js",
+    "prepublishOnly": "npm test",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "pdf",
+    "pdf-form",
+    "fill-pdf",
+    "acroform",
+    "template",
+    "pdf-lib",
+    "document-automation",
+    "cli"
+  ],
+  "author": "Moises Centeno (https://moisescenteno21.github.io)",
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "pdf-template-fill": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moisescenteno21/pdf-template-fill.git"
+  },
+  "homepage": "https://github.com/moisescenteno21/pdf-template-fill#readme",
+  "bugs": {
+    "url": "https://github.com/moisescenteno21/pdf-template-fill/issues"
+  },
+  "engines": {
+    "node": ">=18.3"
+  }
+}
